@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Yash Hulle 👋
 
-<!--
-**yashhulle/YashHulle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Engineering Student
+📍 Pune, India
 
-Here are some ideas to get you started:
+I enjoy building real-world applications using software and hardware, including web apps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Projects
+
+* 🔹 Task Manager Web App – https://task-manager1-6.netlify.app/
+* 🔹 Alcohol Detection System (Arduino)
+* 🔹 AR Animal Viewer
+
+---
+
+## 🛠️ Skills
+
+* Languages: C, C++, Java, Python
+* Web: HTML, CSS, JavaScript
+* Tools: GitHub, Arduino
+* Database: SQL
+
+---
+
+## 📫 Contact
+
+* 📧 [yashhulle11@gmail.com](mailto:yashhulle11@gmail.com)
+* 🔗 linkedin.com/in/yash-hulle-270330379

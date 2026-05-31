@@ -19,7 +19,7 @@ I enjoy building real-world applications using software and hardware, including 
 
 * Languages: C, C++, Java, Python
 * Web: HTML, CSS, JavaScript
-* Tools: GitHub, Arduino
+* Tools: GitHub
 * Database: SQL
 
 ---
